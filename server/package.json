@@ -1,0 +1,24 @@
+{
+  "name": "nbf-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "lru-cache": "^11.1.0",
+    "redis": "^6.0.0",
+    "sql.js": "^1.11.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.8"
+  }
+}

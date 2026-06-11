@@ -1,0 +1,20 @@
+services:
+  redis:
+    image: redis:7-alpine
+
+  server:
+    build:
+      context: ./server
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - PORT=3001
+    depends_on:
+      - redis
+
+  client:
+    build:
+      context: ./client
+    ports:
+      - "8080:80"
+    depends_on:
+      - server
